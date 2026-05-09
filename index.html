@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Chat App</h1>
+
+    <div class="chat" id="chat"></div>
+
+    <form class="bar" id="form" autocomplete="off">
+      <input id="text" type="text" placeholder="Type a message..." maxlength="200" />
+      <button id="send" type="submit">Send</button>
+    </form>
+
+    <div class="small">
+      Saved in your browser (localStorage). Refresh the page and your chat stays.
+      <button id="clear" type="button">Clear</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <!-- Shout out to internee.pk -->
+</body>
+</html>
